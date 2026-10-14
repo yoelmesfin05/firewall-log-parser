@@ -1,0 +1,11 @@
+# Ignore all log and text datasets (like firewall500.log)
+*.log
+*.txt
+
+# Ignore compiled C executables
+*.exe
+main
+a.out
+
+# Ignore local VS Code settings (like launch.json)
+.vscode/
